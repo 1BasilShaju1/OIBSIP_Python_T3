@@ -5,8 +5,8 @@ import threading
 
 from PySide6.QtWidgets import QApplication
 
-from core.assistant_core import AssistantCore
-from gui.app_window import SkyOverlayWindow
+from assistant_core import AssistantCore
+from app_window import SkyOverlayWindow
 
 
 def main():

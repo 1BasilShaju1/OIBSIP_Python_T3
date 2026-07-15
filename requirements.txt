@@ -1,0 +1,29 @@
+# --- GUI ---
+PySide6>=6.6
+
+# --- carried over from the original sky_assistant.py backend ---
+speech_recognition
+requests
+python-dotenv
+screen-brightness-control
+
+# sr.Microphone() needs PyAudio to talk to the mic. The original script
+# used sr.Microphone() without listing this, but it's a hard runtime
+# requirement for it to work at all.
+#
+# On Windows, plain `pip install pyaudio` usually works from a prebuilt
+# wheel. If it fails to build from source, install the matching
+# prebuilt wheel from:
+#   https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio
+pyaudio
+
+# --- TTS: edge-tts, not pyttsx3 (see core/audio_engine.py's docstring) ---
+# This calls Microsoft Edge's online TTS service — it needs internet
+# access to speak at all, unlike the old pyttsx3 engine, which was fully
+# local/offline. There's no offline fallback if the network is down.
+edge-tts
+soundfile   # decodes the MP3 edge-tts returns
+
+# --- new for the GUI's live audio-reactive waveform / word-sync (Step 3) ---
+numpy
+sounddevice

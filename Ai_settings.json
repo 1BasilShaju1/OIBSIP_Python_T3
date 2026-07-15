@@ -1,0 +1,22 @@
+{
+  "ai_name": "Sky",
+  "user_name": "Boss",
+  "voice_name": "en-US-AvaMultilingualNeural",
+  "voice_rate": "+0%",
+  "wake_words": [
+    "hey sky",
+    "hi sky",
+    "sky",
+    "wake up",
+    "hello sky",
+    "hello",
+    "sky you there"
+  ],
+  "default_city": "Thrissur",
+  "sleep_timeout": 600,
+  "contacts": {
+    "mum": "mum@gmail.com",
+    "dad": "dad@gmail.com",
+    "myself": "brother@gmail.com"
+  }
+}

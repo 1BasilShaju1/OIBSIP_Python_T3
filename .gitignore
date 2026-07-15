@@ -1,0 +1,4 @@
+.env
+sky_notes.txt
+sky_errors.log
+__pycache__/
